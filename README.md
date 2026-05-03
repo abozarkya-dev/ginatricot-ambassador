@@ -1,0 +1,1 @@
+# ginatricot-ambassador
