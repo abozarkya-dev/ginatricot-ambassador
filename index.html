@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gina Tricot × Teint — Ambassador Program 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ─── Reset ─────────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+img{max-width:100%;display:block}
+
+/* ─── Tokens ─────────────────────────────────────────── */
+:root{
+  --ink:       #1a1512;
+  --deep:      #3a2210;
+  --chestnut:  #6b3f26;
+  --walnut:    #8b5e3c;
+  --warm:      #a67c5b;
+  --tan:       #c9a882;
+  --sand:      #dfc9ae;
+  --parchment: #ede0ce;
+  --cream:     #f5ede1;
+  --off:       #faf5ef;
+  --white:     #ffffff;
+  --green:     #3d5220;
+  --nav:       60px;
+  --max:       1200px;
+  --pad:       clamp(1.5rem,5vw,4rem);
+}
+
+/* ─── Base ───────────────────────────────────────────── */
+body{font-family:'DM Sans',sans-serif;background:var(--off);color:var(--ink);font-weight:300;line-height:1.7}
+::selection{background:var(--parchment);color:var(--deep)}
+
+/* ─── Nav ────────────────────────────────────────────── */
+#nav{position:fixed;top:0;left:0;right:0;height:var(--nav);background:rgba(250,245,239,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand);display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);z-index:200}
+.nav-brand{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-weight:400;letter-spacing:.1em;color:var(--chestnut);text-decoration:none}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);text-decoration:none;font-weight:400;transition:color .2s}
+.nav-links a:hover{color:var(--deep)}
+.nav-tag{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);border:1px solid var(--sand);padding:.2rem .6rem;border-radius:2px}
+
+/* ─── Utility ────────────────────────────────────────── */
+.serif{font-family:'Cormorant Garamond',serif}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.wrap--narrow{max-width:820px;margin:0 auto;padding:0 var(--pad)}
+.label{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--warm);font-weight:400;display:block;margin-bottom:1rem}
+.rule{border:none;border-top:1px solid var(--sand);margin:0}
+section{padding:clamp(4rem,8vw,8rem) 0}
+h2.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:300;letter-spacing:-.02em;color:var(--deep);line-height:1.1;margin-bottom:clamp(2.5rem,5vw,5rem)}
+h2.section-title em{font-style:italic;color:var(--walnut)}
+p{margin-bottom:1rem;color:var(--walnut);font-weight:300}
+p:last-child{margin-bottom:0}
+a{color:var(--chestnut)}
+
+/* ─── Hero ───────────────────────────────────────────── */
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:var(--nav);position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(160deg,var(--cream) 0%,var(--off) 60%,var(--parchment) 100%);z-index:0}
+.hero-deco{position:absolute;top:8%;right:8%;width:clamp(200px,30vw,420px);height:clamp(200px,30vw,420px);border-radius:50%;border:1px solid var(--sand);opacity:.5;z-index:0}
+.hero-deco2{position:absolute;top:12%;right:12%;width:clamp(130px,20vw,280px);height:clamp(130px,20vw,280px);border-radius:50%;border:1px solid var(--parchment);opacity:.7;z-index:0}
+.hero-inner{position:relative;z-index:1;padding:0 var(--pad) clamp(3rem,6vw,6rem)}
+.hero-inner .wrap{padding:0}
+.hero-kicker{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--warm);margin-bottom:2rem;display:flex;align-items:center;gap:1rem}
+.hero-kicker::before{content:'';display:inline-block;width:2.5rem;height:1px;background:var(--tan)}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(3.5rem,9vw,8rem);font-weight:300;line-height:.92;letter-spacing:-.03em;color:var(--deep);margin-bottom:.15em}
+.hero-title em{font-style:italic;color:var(--walnut)}
+.hero-title .x{color:var(--tan);font-style:normal;font-weight:300;margin:0 .1em}
+.hero-meta{display:flex;align-items:flex-end;justify-content:space-between;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--sand);gap:2rem;flex-wrap:wrap}
+.hero-quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2.5vw,1.5rem);font-style:italic;color:var(--walnut);max-width:540px;line-height:1.4}
+.hero-facts{display:flex;gap:2.5rem;flex-shrink:0}
+.hero-fact{text-align:right}
+.hero-fact .num{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:var(--chestnut);display:block;line-height:1}
+.hero-fact .lbl{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--warm);margin-top:.3rem}
+
+/* ─── About ──────────────────────────────────────────── */
+#about{background:var(--deep)}
+#about .label{color:var(--tan)}
+#about h2.section-title{color:var(--cream)}
+#about h2.section-title em{color:var(--sand)}
+#about p{color:var(--sand)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.about-pillars{display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem}
+.pillar{border-top:1px solid rgba(201,168,130,.2);padding-top:1.2rem}
+.pillar-name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;color:var(--sand);margin-bottom:.3rem}
+.pillar p{color:rgba(223,201,174,.7);font-size:.9rem}
+.about-right{display:flex;flex-direction:column;gap:3rem}
+.about-statement{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;font-style:italic;color:var(--cream);line-height:1.2}
+.about-cocreate{border-left:1px solid rgba(201,168,130,.3);padding-left:1.5rem}
+.about-cocreate p{color:var(--sand);margin-bottom:.5rem}
+.cocreate-items{display:flex;flex-direction:column;gap:.5rem;margin-top:1rem}
+.cocreate-item{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tan)}
+
+/* ─── Case for D&I ───────────────────────────────────── */
+#case .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--sand);border:1px solid var(--sand);margin:3rem 0}
+.stat-box{background:var(--off);padding:2rem 1.5rem;text-align:center}
+.stat-box .big{font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:300;color:var(--chestnut);line-height:1;display:block}
+.stat-box .desc{font-size:.82rem;color:var(--walnut);margin-top:.6rem;line-height:1.4}
+.stat-box .src{font-size:.62rem;color:var(--tan);margin-top:.8rem;letter-spacing:.06em}
+.sweden-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;margin-top:3rem}
+.sweden-item{border-top:1px solid var(--sand);padding-top:1.2rem}
+.sweden-item .val{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--chestnut)}
+.sweden-item p{font-size:.85rem;margin-top:.3rem}
+.threes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--sand);margin-top:3rem}
+.three-box{background:var(--cream);padding:2rem 1.5rem}
+.three-box .letter{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;color:var(--tan);line-height:1}
+.three-box .word{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--deep);margin-top:.2rem}
+.three-box p{font-size:.82rem;margin-top:.5rem}
+
+/* ─── Lectures ───────────────────────────────────────── */
+.lecture-header{background:var(--chestnut);padding:clamp(2.5rem,5vw,4rem) var(--pad)}
+.lecture-header .wrap{padding:0}
+.lecture-header .label{color:var(--sand)}
+.lecture-header h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:300;color:var(--cream);line-height:1.15}
+.lecture-header h2 em{font-style:italic;color:var(--sand)}
+.lecture-body{background:var(--off);padding:clamp(3rem,6vw,6rem) 0}
+
+/* 6 pillars */
+.pillars-hex{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:2.5rem 0}
+.ph-item{background:var(--cream);padding:1.8rem 1.5rem;border-top:2px solid var(--chestnut)}
+.ph-item h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--deep);margin-bottom:.5rem}
+.ph-item p{font-size:.83rem;margin-bottom:0}
+
+/* terminology cards */
+.term-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:2.5rem 0}
+.term-card{border:1px solid var(--sand);padding:1.8rem;background:var(--white)}
+.term-card .num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:var(--parchment);line-height:1;display:block}
+.term-card h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--deep);margin-top:-.5rem;margin-bottom:.75rem}
+.term-card p{font-size:.83rem;margin-bottom:0}
+
+/* intersectionality web */
+.intersection-wrap{margin:2.5rem 0;padding:2.5rem;background:var(--cream);border:1px solid var(--sand);text-align:center}
+.intersection-center{font-family:'Cormorant Garamond',serif;font-size:2rem;font-style:italic;color:var(--deep);margin-bottom:1.5rem}
+.intersection-tags{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.i-tag{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:.4rem .9rem;border:1px solid var(--sand);border-radius:40px;color:var(--walnut);background:var(--white)}
+
+/* cultural intelligence */
+.ci-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin:2.5rem 0}
+.ci-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.ci-item{padding:1.8rem;background:var(--cream)}
+.ci-item h4{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--chestnut);margin-bottom:.4rem}
+.ci-item p{font-size:.83rem;margin:0}
+
+/* bias types */
+.bias-wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--sand);margin:2.5rem 0}
+.bias-item{background:var(--off);padding:1.4rem;text-align:center}
+.bias-item p{font-size:.8rem;font-weight:400;color:var(--deep);margin:0;letter-spacing:.02em}
+
+/* 8 ways */
+.ways-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin:2.5rem 0}
+.way-item{display:flex;gap:1.2rem;align-items:flex-start}
+.way-num{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:var(--parchment);line-height:1;flex-shrink:0;width:2rem;text-align:center}
+.way-content h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--deep);margin-bottom:.3rem}
+.way-content p{font-size:.82rem;margin:0}
+
+/* ─── Workshop Findings ──────────────────────────────── */
+#workshop1{background:var(--deep)}
+#workshop1 .label{color:var(--tan)}
+#workshop1 h2.section-title{color:var(--cream)}
+#workshop1 h2.section-title em{color:var(--sand)}
+
+.findings-intro{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.8rem);font-style:italic;color:var(--sand);max-width:600px;margin-bottom:3rem;line-height:1.4}
+
+/* what ambassadors said */
+.ambassador-voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:2.5rem 0}
+.voice-card{background:rgba(255,255,255,.06);border:1px solid rgba(201,168,130,.15);padding:1.8rem}
+.voice-card h4{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tan);margin-bottom:1.2rem}
+.voice-tag{display:inline-block;font-size:.75rem;color:var(--sand);margin:.15rem .1rem}
+.voice-tag strong{color:var(--cream)}
+
+/* success / fail toggle */
+.sf-tabs{display:flex;gap:0;margin:2.5rem 0 0;border-bottom:1px solid rgba(201,168,130,.2)}
+.sf-tab{padding:.8rem 1.8rem;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);cursor:pointer;border-bottom:2px solid transparent;transition:all .2s;background:none;border-top:none;border-left:none;border-right:none;font-family:'DM Sans',sans-serif}
+.sf-tab.active{color:var(--cream);border-bottom-color:var(--tan)}
+.sf-panel{display:none;padding:2.5rem 0}
+.sf-panel.active{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.sf-group{background:rgba(255,255,255,.05);padding:1.5rem;border-top:1px solid rgba(201,168,130,.2)}
+.sf-group h5{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);margin-bottom:.8rem}
+.sf-group ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.sf-group li{font-size:.83rem;color:var(--sand);padding-left:1rem;position:relative}
+.sf-group li::before{content:'—';position:absolute;left:0;color:var(--walnut);font-size:.7rem;top:.15em}
+
+/* priority ranking */
+.priority-list{display:flex;flex-direction:column;gap:0;margin:2.5rem 0}
+.priority-item{display:flex;align-items:center;gap:1.5rem;padding:1rem 0;border-bottom:1px solid rgba(201,168,130,.12)}
+.priority-rank{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--walnut);width:2.5rem;flex-shrink:0;line-height:1}
+.priority-bar-wrap{flex:1;height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.priority-bar{height:100%;background:var(--tan);border-radius:2px;transition:width .6s ease}
+.priority-name{font-size:.82rem;color:var(--sand);min-width:220px;flex-shrink:0}
+.priority-tag{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .6rem;border-radius:2px;flex-shrink:0}
+.tag-high{background:rgba(107,63,38,.5);color:var(--sand)}
+.tag-complex{background:rgba(61,82,32,.4);color:rgba(201,168,130,.9)}
+.tag-fruit{background:rgba(139,94,60,.4);color:var(--sand)}
+
+/* leadership vs ambassador */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(201,168,130,.15);margin:2.5rem 0}
+.vs-col{background:rgba(26,21,18,.6);padding:2rem}
+.vs-col h4{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tan);margin-bottom:1.5rem}
+.vs-quadrant{margin-bottom:1.5rem}
+.vs-quadrant h5{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(201,168,130,.6);margin-bottom:.6rem}
+.vs-quadrant ul{list-style:none;display:flex;flex-direction:column;gap:.3rem}
+.vs-quadrant li{font-size:.78rem;color:var(--sand);padding-left:.8rem;position:relative}
+.vs-quadrant li::before{content:'›';position:absolute;left:0;color:var(--walnut)}
+
+/* challenges */
+.challenges-list{display:flex;flex-direction:column;gap:1rem;margin:2.5rem 0}
+.challenge-item{display:flex;align-items:center;gap:1.5rem}
+.challenge-score{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--tan);width:2.5rem;flex-shrink:0;text-align:right}
+.challenge-bar-wrap{flex:1;height:3px;background:rgba(255,255,255,.08);border-radius:2px}
+.challenge-bar{height:100%;background:linear-gradient(90deg,var(--chestnut),var(--tan));border-radius:2px}
+.challenge-name{font-size:.82rem;color:var(--sand);min-width:300px;flex-shrink:0}
+.challenge-highlight{background:rgba(107,63,38,.2);border-left:2px solid var(--tan);padding:.8rem 1.2rem;margin:2rem 0}
+.challenge-highlight p{color:var(--sand);font-size:.85rem;margin:0}
+
+/* ─── Lecture 2 ──────────────────────────────────────── */
+#lecture2 .lecture-header{background:var(--walnut)}
+.allyship-def{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.8rem);font-style:italic;color:var(--deep);border-left:3px solid var(--chestnut);padding-left:2rem;margin:2.5rem 0;line-height:1.5}
+.principles-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin:2.5rem 0}
+.principle-item{background:var(--cream);padding:1.8rem;border-top:1px solid var(--sand)}
+.principle-item .code{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--warm);margin-bottom:.5rem;display:block}
+.principle-item h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--deep);margin-bottom:.5rem}
+.principle-item p{font-size:.83rem;margin:0}
+
+/* psych safety */
+.ps-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin:2.5rem 0}
+.ps-item{padding:1.8rem;border:1px solid var(--sand);background:var(--white)}
+.ps-item h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--deep);margin-bottom:.5rem}
+.ps-item p{font-size:.83rem;margin:0}
+.ps-stat{text-align:center;padding:3rem;background:var(--cream);margin:2.5rem 0}
+.ps-stat .big{font-family:'Cormorant Garamond',serif;font-size:clamp(4rem,8vw,7rem);font-weight:300;color:var(--chestnut);line-height:1;display:block}
+.ps-stat p{font-size:.9rem;max-width:400px;margin:.5rem auto 0}
+
+/* 7 behaviors */
+.behavior-accordion{display:flex;flex-direction:column;gap:.5rem;margin:2.5rem 0}
+.beh-item{border:1px solid var(--sand);background:var(--white);overflow:hidden}
+.beh-header{display:flex;align-items:center;gap:1.5rem;padding:1.2rem 1.5rem;cursor:pointer;user-select:none;transition:background .2s}
+.beh-header:hover{background:var(--cream)}
+.beh-icon{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;color:var(--tan);width:6rem;flex-shrink:0}
+.beh-title{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--deep);flex:1}
+.beh-arrow{color:var(--tan);font-size:.8rem;transition:transform .3s}
+.beh-item.open .beh-arrow{transform:rotate(90deg)}
+.beh-body{display:none;padding:0 1.5rem 1.5rem 8.1rem}
+.beh-body.open{display:block}
+.beh-body p{font-size:.85rem;color:var(--walnut);margin-bottom:.75rem}
+.beh-body ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.beh-body li{font-size:.83rem;color:var(--walnut);padding-left:1.2rem;position:relative}
+.beh-body li::before{content:'›';position:absolute;left:0;color:var(--tan)}
+
+/* ALLY framework */
+.ally-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin:2.5rem 0}
+.ally-item{background:var(--deep);padding:2rem 1.5rem;text-align:center}
+.ally-letter{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:var(--tan);line-height:1;display:block}
+.ally-word{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--cream);margin-top:.2rem;margin-bottom:.8rem}
+.ally-desc{font-size:.78rem;color:var(--sand);line-height:1.5}
+
+/* 7 practices */
+.practices-list{display:flex;flex-direction:column;gap:0;margin:2.5rem 0}
+.practice-item{display:grid;grid-template-columns:3rem 1fr;gap:1.5rem;padding:2rem 0;border-top:1px solid var(--sand);align-items:start}
+.practice-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--parchment);line-height:1;text-align:right}
+.practice-content h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--deep);margin-bottom:.5rem}
+.practice-content p{font-size:.85rem;margin:0}
+
+/* ─── Strategic Direction ────────────────────────────── */
+#strategy{background:var(--cream)}
+.strat-areas{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:3rem 0}
+.strat-area{background:var(--white);padding:2rem;border-top:3px solid var(--chestnut)}
+.strat-area h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--deep);margin-bottom:1rem;line-height:1.2}
+.strat-area p{font-size:.84rem;margin:0}
+.vision-mission{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;margin:3rem 0}
+.vm-box{padding:2rem;border:1px solid var(--sand);background:var(--white)}
+.vm-box h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--chestnut);margin-bottom:1rem}
+.vm-box p{font-size:.83rem;margin:0}
+.vm-goals{background:var(--off);padding:2rem;border:1px solid var(--sand)}
+.vm-goals h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--chestnut);margin-bottom:1rem}
+.vm-goals ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.vm-goals li{font-size:.82rem;color:var(--walnut);padding-left:1rem;position:relative}
+.vm-goals li::before{content:'—';position:absolute;left:0;color:var(--tan)}
+
+/* ─── Initiatives ────────────────────────────────────── */
+#initiatives{background:var(--off)}
+.init-filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:3rem}
+.init-filter{padding:.45rem 1.1rem;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--sand);background:transparent;color:var(--warm);cursor:pointer;border-radius:2px;font-family:'DM Sans',sans-serif;transition:all .2s}
+.init-filter.active,.init-filter:hover{background:var(--chestnut);border-color:var(--chestnut);color:var(--cream)}
+.initiatives-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.init-card{background:var(--white);border:1px solid var(--sand);overflow:hidden;transition:opacity .3s,transform .3s}
+.init-card.hidden{display:none}
+.init-card-header{padding:1.5rem 1.8rem 1.2rem;border-bottom:1px solid var(--cream)}
+.init-card-header .priority-badge{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .75rem;border-radius:2px;display:inline-block;margin-bottom:.8rem}
+.badge-high{background:rgba(107,63,38,.12);color:var(--chestnut);border:1px solid rgba(107,63,38,.2)}
+.badge-fruit{background:rgba(61,82,32,.1);color:var(--green);border:1px solid rgba(61,82,32,.2)}
+.badge-complex{background:rgba(139,94,60,.1);color:var(--walnut);border:1px solid rgba(139,94,60,.2)}
+.badge-interesting{background:rgba(166,124,91,.1);color:var(--warm);border:1px solid rgba(166,124,91,.2)}
+.teint-rec{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tan);border:1px solid var(--tan);padding:.2rem .5rem;border-radius:2px;margin-left:.5rem;vertical-align:middle}
+.init-card-header h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--deep);line-height:1.2}
+.init-card-body{padding:1.5rem 1.8rem}
+.init-grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.init-cell{border-top:1px solid var(--cream);padding-top:1rem}
+.init-cell .cell-label{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);display:block;margin-bottom:.4rem}
+.init-cell p{font-size:.8rem;color:var(--walnut);margin:0;line-height:1.5}
+.init-cell ul{list-style:none;display:flex;flex-direction:column;gap:.2rem;margin-top:.3rem}
+.init-cell li{font-size:.78rem;color:var(--walnut);padding-left:.8rem;position:relative}
+.init-cell li::before{content:'›';position:absolute;left:0;color:var(--tan)}
+.init-cell .barrier{color:var(--warm);font-size:.78rem;margin-bottom:.2rem;font-weight:400}
+.init-cell .solution{color:var(--walnut);font-size:.78rem;margin-bottom:.5rem}
+.init-teint-note{background:var(--cream);padding:.8rem 1rem;border-left:2px solid var(--tan);font-size:.8rem;color:var(--walnut);margin-top:1rem;font-style:italic}
+
+/* ─── Roadmap ────────────────────────────────────────── */
+#roadmap{background:var(--deep)}
+#roadmap .label{color:var(--tan)}
+#roadmap h2.section-title{color:var(--cream)}
+.roadmap-wrap{overflow-x:auto;margin:3rem 0}
+.roadmap-table{width:100%;min-width:900px;border-collapse:collapse}
+.roadmap-table th{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);font-weight:400;padding:.8rem .6rem;text-align:center;border-bottom:1px solid rgba(201,168,130,.2)}
+.roadmap-table th.init-col{text-align:left;width:200px}
+.roadmap-table td{padding:.5rem .4rem;border-bottom:1px solid rgba(255,255,255,.04)}
+.roadmap-table td.init-name{font-size:.78rem;color:var(--sand);padding-left:0}
+.roadmap-table td.q-cell{text-align:center}
+.dot-setup{width:10px;height:10px;border-radius:50%;background:var(--tan);opacity:.5;margin:auto;display:block}
+.dot-active{width:10px;height:10px;border-radius:50%;background:var(--chestnut);margin:auto;display:block}
+.dot-steady{width:10px;height:10px;border-radius:50%;background:var(--walnut);opacity:.7;margin:auto;display:block}
+.dot-bar{height:4px;background:var(--chestnut);border-radius:2px;opacity:.7;margin:auto;display:block}
+.kpi-gates{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(201,168,130,.2);margin:3rem 0}
+.kpi-gate{background:rgba(26,21,18,.7);padding:1.5rem}
+.kpi-gate h4{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);margin-bottom:1rem}
+.kpi-gate ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.kpi-gate li{font-size:.78rem;color:var(--sand);padding-left:.8rem;position:relative;line-height:1.4}
+.kpi-gate li::before{content:'▸';position:absolute;left:0;color:var(--chestnut);font-size:.6rem;top:.2em}
+
+/* ─── Next Steps ─────────────────────────────────────── */
+#nextsteps{background:var(--cream)}
+.steps90-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin:3rem 0}
+.step90{background:var(--white);padding:2rem;border:1px solid var(--sand)}
+.step90 .period{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);display:block;margin-bottom:1rem;font-weight:400}
+.step90 h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--deep);margin-bottom:1rem}
+.step90 ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.step90 li{font-size:.82rem;color:var(--walnut);padding-left:1rem;position:relative;line-height:1.5}
+.step90 li::before{content:'—';position:absolute;left:0;color:var(--tan)}
+
+.partnership-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin:3rem 0}
+.partner-track{background:var(--white);padding:2rem;border:1px solid var(--sand)}
+.partner-track .track-letter{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:var(--parchment);line-height:1;margin-bottom:.5rem}
+.partner-track h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--deep);margin-bottom:.3rem}
+.partner-track .track-meta{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--warm);margin-bottom:1rem;display:block}
+.partner-track ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.partner-track li{font-size:.82rem;color:var(--walnut);padding-left:1rem;position:relative}
+.partner-track li::before{content:'›';position:absolute;left:0;color:var(--tan)}
+
+/* ─── Footer ─────────────────────────────────────────── */
+footer{background:var(--ink);padding:clamp(2.5rem,5vw,4rem) var(--pad);display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.footer-brand{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:300;color:var(--sand);letter-spacing:.08em}
+.footer-note{font-size:.7rem;color:rgba(201,168,130,.5);letter-spacing:.06em}
+.footer-right{font-size:.7rem;color:rgba(201,168,130,.4);text-align:right;letter-spacing:.06em}
+
+/* ─── Responsive ─────────────────────────────────────── */
+@media(max-width:900px){
+  .nav-links{display:none}
+  .about-grid,.pillars-hex,.term-cards,.vs-grid,.strat-areas,.vision-mission,.initiatives-grid,.steps90-grid,.partnership-grid{grid-template-columns:1fr}
+  .threes-grid,.ways-grid,.ps-grid,.ally-grid,.kpi-gates{grid-template-columns:1fr 1fr}
+  .ambassador-voices,.sf-panel.active,.bias-wrap{grid-template-columns:1fr}
+  .init-grid9{grid-template-columns:1fr}
+  .hero-facts{flex-direction:column;align-items:flex-end;gap:1rem}
+}
+@media(max-width:600px){
+  .threes-grid,.ways-grid,.ps-grid,.ally-grid,.kpi-gates{grid-template-columns:1fr}
+  .practice-item{grid-template-columns:2rem 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-brand">Gina Tricot <span style="color:var(--tan);margin:0 .3em">×</span> Teint</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#case">The Case</a></li>
+    <li><a href="#lecture1">Lecture 1</a></li>
+    <li><a href="#workshop1">Findings</a></li>
+    <li><a href="#lecture2">Lecture 2</a></li>
+    <li><a href="#strategy">Strategy</a></li>
+    <li><a href="#initiatives">Initiatives</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#nextsteps">Next Steps</a></li>
+  </ul>
+  <span class="nav-tag">Confidential · 2026</span>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-deco"></div>
+  <div class="hero-deco2"></div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <p class="hero-kicker">Ambassador Program · 2026</p>
+      <h1 class="hero-title">
+        Gina Tricot<span class="x">×</span><em>Teint</em>
+      </h1>
+      <div class="hero-meta">
+        <p class="hero-quote">"Diversity is a fact. Inclusion is an action. And it's everyone's business."</p>
+        <div class="hero-facts">
+          <div class="hero-fact">
+            <span class="num">2</span>
+            <span class="lbl">Sessions</span>
+          </div>
+          <div class="hero-fact">
+            <span class="num">19</span>
+            <span class="lbl">Ambassadors</span>
+          </div>
+          <div class="hero-fact">
+            <span class="num">12</span>
+            <span class="lbl">Initiatives</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT TEINT -->
+<section id="about">
+  <div class="wrap">
+    <span class="label">About Teint</span>
+    <div class="about-grid">
+      <div>
+        <h2 class="section-title">We design <em>obvious</em> products.</h2>
+        <p>Teint is built on a simple belief: products that work for everyone shouldn't be the exception. We partner with companies to embed diversity and inclusion where it matters most — in culture, communication, and what gets made.</p>
+        <p>We are three entrepreneurs with a passion for humans. Our work spans three areas:</p>
+        <div class="about-pillars">
+          <div class="pillar"><div class="pillar-name">Branding</div><p>Helping brands reflect the full spectrum of the people they serve.</p></div>
+          <div class="pillar"><div class="pillar-name">Communication</div><p>Crafting messages that include, rather than exclude, by default.</p></div>
+          <div class="pillar"><div class="pillar-name">Product Design</div><p>Building the case for products that work for every skin, body, and background.</p></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-statement">"Inclusion is the new sustainable."</p>
+        <div class="about-cocreate">
+          <p>We believe in co-creating with companies — joining forces to advance D&I for consumers and employees alike. The work lives at the intersection of:</p>
+          <div class="cocreate-items">
+            <span class="cocreate-item">Economic advantage</span>
+            <span class="cocreate-item">Social responsibility</span>
+            <span class="cocreate-item">Mental wellbeing</span>
+          </div>
+        </div>
+        <p style="color:var(--sand);font-size:.8rem">Teint Talks is our podcast about diversity and inclusion — highlighting perspectives from people across different industries.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE CASE -->
+<section id="case">
+  <div class="wrap">
+    <span class="label">The Business Case</span>
+    <h2 class="section-title">Looking at <em>the numbers</em></h2>
+
+    <div class="stats-grid">
+      <div class="stat-box"><span class="big">2.3×</span><p class="desc">Higher cash flow per employee in diverse companies</p><p class="src">McKinsey</p></div>
+      <div class="stat-box"><span class="big">19%</span><p class="desc">Revenue increase with diverse management teams</p><p class="src">BCG</p></div>
+      <div class="stat-box"><span class="big">15%</span><p class="desc">More likely to beat industry median returns — gender-diverse companies</p><p class="src">McKinsey</p></div>
+      <div class="stat-box"><span class="big">75%</span><p class="desc">Of employees prefer companies with visible diversity commitments</p><p class="src">The Bright Initiative</p></div>
+      <div class="stat-box"><span class="big">5.4×</span><p class="desc">Higher employee retention in inclusive workplaces</p><p class="src">The Bright Initiative</p></div>
+    </div>
+
+    <hr class="rule" style="margin:3rem 0">
+    <span class="label">Sweden — The Market Context</span>
+
+    <div class="sweden-row">
+      <div class="sweden-item"><div class="val">20%</div><p>Of Sweden's population is foreign-born</p></div>
+      <div class="sweden-item"><div class="val">33%</div><p>Of all Swedish children have at least one parent born abroad</p></div>
+      <div class="sweden-item"><div class="val">50%</div><p>By 2050, half of Swedish children will have at least one foreign-born parent</p></div>
+      <div class="sweden-item"><div class="val">400bn</div><p>SEK — the purchasing power of foreign-born residents in Sweden (USD 3.5tn in the USA)</p></div>
+    </div>
+    <p style="font-size:.72rem;color:var(--tan);margin-top:1rem">Source: SCB, Google Inclusion Team Report</p>
+
+    <hr class="rule" style="margin:3rem 0">
+    <span class="label">Swedish Youth — Two Realities</span>
+
+    <div class="threes-grid">
+      <div class="three-box"><div class="letter">F</div><div class="word">Family</div><p>70% of youth with foreign-born parents say making their parents happy is their highest life goal. Among those with Swedish-born parents: 20%.</p></div>
+      <div class="three-box"><div class="letter">F</div><div class="word">Faith</div><p>75% of youth with foreign-born parents say religion is important to them. Among those with Swedish-born parents: 14%.</p></div>
+      <div class="three-box"><div class="letter">F</div><div class="word">Food</div><p>Cultural identity, heritage and belonging expressed through what we eat, share, and celebrate together.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LECTURE 1 -->
+<section id="lecture1" style="padding:0">
+  <div class="lecture-header">
+    <div class="wrap">
+      <span class="label">Lecture 1 · Session 1</span>
+      <h2>Accelerating D&I — <em>Becoming Aware of Our Biases</em></h2>
+    </div>
+  </div>
+  <div class="lecture-body">
+    <div class="wrap">
+
+      <span class="label">Why an Inclusive Culture Matters</span>
+      <div class="pillars-hex">
+        <div class="ph-item"><h4>Equality</h4><p>Same rules, same chances. Decisions based on competence — not assumptions.</p></div>
+        <div class="ph-item"><h4>Belonging</h4><p>You don't have to fit in to belong. Your voice matters as you are.</p></div>
+        <div class="ph-item"><h4>Innovation</h4><p>Different minds create better ideas. Diversity fuels creativity and smarter solutions.</p></div>
+        <div class="ph-item"><h4>Openness</h4><p>Different views are welcome. Respect comes before agreement.</p></div>
+        <div class="ph-item"><h4>Potential</h4><p>People perform best when they feel safe to speak. Belonging unlocks engagement, loyalty, and impact.</p></div>
+        <div class="ph-item"><h4>Reputation</h4><p>Inclusion attracts both talent and customers. People choose brands that reflect the world they live in.</p></div>
+      </div>
+      <p style="font-size:.72rem;color:var(--tan)">Source: McKinsey (2020)</p>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">Three Key Terms</span>
+      <div class="term-cards">
+        <div class="term-card"><span class="num">01</span><h4>Intersectionality</h4><p>The ways in which different aspects of a person's identity — what we call layers — affect how we are viewed by others.</p></div>
+        <div class="term-card"><span class="num">02</span><h4>Cultural Intelligence</h4><p>An outsider's ability to understand unfamiliar gestures and behaviours in the same way that people from that culture would.</p></div>
+        <div class="term-card"><span class="num">03</span><h4>Unconscious Bias</h4><p>Automatic assumptions we make about others without realising it, shaping our behaviour and decisions.</p></div>
+      </div>
+
+      <span class="label" style="margin-top:2.5rem">What Intersectionality Looks Like</span>
+      <div class="intersection-wrap">
+        <div class="intersection-center">Identity is layered, not linear</div>
+        <div class="intersection-tags">
+          <span class="i-tag">Gender</span><span class="i-tag">Age</span><span class="i-tag">Linguistic Diversity</span><span class="i-tag">Nationality</span><span class="i-tag">Social Status</span><span class="i-tag">Legal Status</span><span class="i-tag">Sexual Orientation</span><span class="i-tag">Race</span><span class="i-tag">Ethnicity</span><span class="i-tag">Disability</span>
+        </div>
+        <p style="margin-top:1.2rem;font-size:.78rem;color:var(--warm);text-align:center">56% of men with disabilities from minority ethnic backgrounds in the UK experience a pay gap — compared to non-disabled white British men. <span style="color:var(--tan)">Source: WEF (2020)</span></p>
+      </div>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">Cultural Intelligence — 4 Practical Aspects</span>
+      <div class="ci-row" style="margin:2.5rem 0">
+        <div class="ci-item"><h4>Drive</h4><p>Motivation and confidence to engage with people from different backgrounds.</p></div>
+        <div class="ci-item"><h4>Knowledge</h4><p>Understanding of cultural norms, values, and practices across groups.</p></div>
+        <div class="ci-item"><h4>Strategy</h4><p>Planning how to approach and make sense of intercultural encounters.</p></div>
+        <div class="ci-item"><h4>Action</h4><p>Adapting behaviour appropriately in different cultural contexts.</p></div>
+      </div>
+      <p style="font-size:.72rem;color:var(--tan)">Source: Cultural Intelligence Center / HBR (2004)</p>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">Unconscious Bias — 8 Types in Most Companies</span>
+      <div class="bias-wrap">
+        <div class="bias-item"><p>Ageism</p></div>
+        <div class="bias-item"><p>Gender Bias</p></div>
+        <div class="bias-item"><p>Beauty Bias</p></div>
+        <div class="bias-item"><p>The Halo Effect</p></div>
+        <div class="bias-item"><p>Perception Bias</p></div>
+        <div class="bias-item"><p>Conformity Bias</p></div>
+        <div class="bias-item"><p>Confirmation Bias</p></div>
+        <div class="bias-item"><p>Affinity Bias</p></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2.5rem 0">
+        <div class="stat-box" style="background:var(--cream)"><span class="big">60%</span><p class="desc">of respondents believed their workplace is biased</p><p class="src">Deloitte (2019)</p></div>
+        <div class="stat-box" style="background:var(--cream)"><span class="big">39%</span><p class="desc">experience bias at least once per month</p><p class="src">Deloitte (2019)</p></div>
+      </div>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">Eight Ways to Address Unconscious Bias</span>
+      <div class="ways-grid">
+        <div class="way-item"><div class="way-num">1</div><div class="way-content"><h4>Be Aware</h4><p>Bias is part of being human. Take an Implicit Association Test (IAT) to become more aware of your own biases.</p></div></div>
+        <div class="way-item"><div class="way-num">2</div><div class="way-content"><h4>Make Considered Decisions</h4><p>Unintentional bias is more likely with fast decisions. Take a step back before acting on instinct.</p></div></div>
+        <div class="way-item"><div class="way-num">3</div><div class="way-content"><h4>Monitor Behaviour</h4><p>Question your first impressions and extreme reactions. Reflect on rapid decisions — were they objective?</p></div></div>
+        <div class="way-item"><div class="way-num">4</div><div class="way-content"><h4>Widen Your Social Circle</h4><p>Don't sit with the same colleague every day. Spend time with people from different cultural and academic backgrounds.</p></div></div>
+        <div class="way-item"><div class="way-num">5</div><div class="way-content"><h4>Set Ground Rules</h4><p>Don't tolerate interruptions. Ensure everyone gets a fair hearing and an equal chance to give their opinion.</p></div></div>
+        <div class="way-item"><div class="way-num">6</div><div class="way-content"><h4>Avoid Assumptions</h4><p>Don't assume you know best — you may jump to the wrong conclusion. Ask rather than presume.</p></div></div>
+        <div class="way-item"><div class="way-num">7</div><div class="way-content"><h4>Use Lists</h4><p>Have lists for "housekeeping" tasks to ensure fairness and reduce the potential for gender stereotyping.</p></div></div>
+        <div class="way-item"><div class="way-num">8</div><div class="way-content"><h4>Apologise When Wrong</h4><p>We can only deal with bias if we are honest and admit mistakes. A timely apology creates a positive team culture.</p></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WORKSHOP 1 FINDINGS -->
+<section id="workshop1">
+  <div class="wrap">
+    <span class="label">Workshop 1 Findings · 17 of 19 Ambassadors</span>
+    <h2 class="section-title">What <em>the ambassadors</em> said</h2>
+    <p class="findings-intro">"From Insight to Action — priorities, roles, and real ambassador impact."</p>
+
+    <span class="label">Responsibility as a D&I Ambassador — Themes</span>
+    <div class="ambassador-voices">
+      <div class="voice-card">
+        <h4>Inclusion &amp; Belonging</h4>
+        <p class="voice-tag"><strong>Inclusion</strong> — 5 mentions</p>
+        <p class="voice-tag"><strong>Belonging</strong> — 1</p>
+        <p class="voice-tag"><strong>Equal / Equality</strong> — 1</p>
+        <p class="voice-tag"><strong>Justice</strong> — 1</p>
+      </div>
+      <div class="voice-card">
+        <h4>People &amp; Wellbeing</h4>
+        <p class="voice-tag"><strong>People</strong> — 3 mentions</p>
+        <p class="voice-tag"><strong>Safe space</strong> — 2</p>
+        <p class="voice-tag"><strong>Wellbeing</strong> — 1</p>
+        <p class="voice-tag"><strong>Safer environment</strong> — 1</p>
+      </div>
+      <div class="voice-card">
+        <h4>Communication &amp; Action</h4>
+        <p class="voice-tag"><strong>Listen to everyone</strong> — 1</p>
+        <p class="voice-tag"><strong>Open communication</strong> — 1</p>
+        <p class="voice-tag"><strong>Education</strong> — 1</p>
+        <p class="voice-tag"><strong>Practical implementation</strong> — 1</p>
+      </div>
+    </div>
+
+    <hr class="rule" style="border-color:rgba(201,168,130,.15);margin:3rem 0">
+    <span class="label">When Does Inclusion Succeed — and When Does It Fail?</span>
+
+    <div class="sf-tabs">
+      <button class="sf-tab active" onclick="switchTab(this,'success')">When it succeeds</button>
+      <button class="sf-tab" onclick="switchTab(this,'fail')">When it fails</button>
+    </div>
+
+    <div id="success" class="sf-panel active">
+      <div class="sf-group"><h5>Voice &amp; Recognition</h5><ul><li>All voices are heard</li><li>When I'm heard</li><li>Everyone feels seen</li><li>Everyone feels they matter</li></ul></div>
+      <div class="sf-group"><h5>Belonging &amp; Togetherness</h5><ul><li>Be part of the group — 6 mentions</li><li>Everyone feels included</li><li>Everyone feels involved</li><li>We work together / Teamwork</li></ul></div>
+      <div class="sf-group"><h5>Safety, Culture &amp; Energy</h5><ul><li>Everyone feels safe — 4 mentions</li><li>Equality / everyone has equal value</li><li>Happy and motivated staff</li><li>Smile and laughter</li></ul></div>
+    </div>
+
+    <div id="fail" class="sf-panel">
+      <div class="sf-group"><h5>Exclusion &amp; Silence</h5><ul><li>People feel excluded — 4 mentions</li><li>People feel unseen / unheard</li><li>Some voices are not heard</li><li>Not able to speak</li></ul></div>
+      <div class="sf-group"><h5>Culture &amp; Motivation</h5><ul><li>Unhappy staff — 7 mentions (structural env.)</li><li>Staff feels unmotivated</li><li>Discrimination</li><li>Lack of equity / unsafe environment</li></ul></div>
+      <div class="sf-group"><h5>Communication Breakdown</h5><ul><li>Bad communication</li><li>When people don't listen</li><li>We don't collaborate</li><li>Patterns are not broken</li></ul></div>
+    </div>
+
+    <hr class="rule" style="border-color:rgba(201,168,130,.15);margin:3rem 0">
+    <span class="label">Ambassador Priority Ranking — Ordered by Votes</span>
+
+    <div class="priority-list" id="priorityList"></div>
+
+    <hr class="rule" style="border-color:rgba(201,168,130,.15);margin:3rem 0">
+    <span class="label">Leadership vs Ambassador — Where Priorities Diverge</span>
+
+    <div class="vs-grid">
+      <div class="vs-col">
+        <h4>Leadership</h4>
+        <div class="vs-quadrant"><h5>High Priorities</h5><ul><li>Inclusion &amp; Strategy</li><li>Inclusive Leadership &amp; Training</li><li>Safe &amp; Attractive Workplace</li><li>Gender Equality &amp; Women's Leadership</li></ul></div>
+        <div class="vs-quadrant"><h5>Low Hanging Fruit</h5><ul><li>Free Menstrual Products</li><li>Understand Employees (Language)</li><li>Open Dialogue &amp; Understanding</li><li>Celebrate Diversity · Expanded Holiday Calendar</li></ul></div>
+        <div class="vs-quadrant"><h5>Interesting but Complex</h5><ul><li>Representation in Media</li><li>Inclusive Design &amp; Communication</li></ul></div>
+      </div>
+      <div class="vs-col">
+        <h4>Ambassadors</h4>
+        <div class="vs-quadrant"><h5>High Priorities</h5><ul><li>Safe &amp; Attractive Workplace ✦</li><li>Understand Employees (Language) ✦</li><li>Inclusive Leadership &amp; Training ✦</li><li>Inclusive Recruitment &amp; Gender Equality</li><li>Gender Equality &amp; Women's Leadership</li></ul></div>
+        <div class="vs-quadrant"><h5>Low Hanging Fruit</h5><ul><li>Inclusion &amp; Strategy</li><li>Expanded Holiday Calendar</li><li>Free Menstrual Products</li></ul></div>
+        <div class="vs-quadrant"><h5>Interesting but Complex</h5><ul><li>Representation in Media</li><li>Equal Opportunities (online &amp; offline)</li><li>Inclusive Design &amp; Communication</li></ul></div>
+      </div>
+    </div>
+
+    <div style="margin:2rem 0;padding:1.2rem 1.5rem;border:1px solid rgba(201,168,130,.15);background:rgba(255,255,255,.04)">
+      <span class="label" style="margin-bottom:.5rem">Key Insight — Where They Differ</span>
+      <p style="color:var(--sand);font-size:.85rem;margin:0"><strong style="color:var(--cream)">Leadership</strong> prioritises strategy and structural change. <strong style="color:var(--cream)">Ambassadors</strong> prioritise day-to-day employee experience: safe workplace, language, inclusive leadership. Both groups see media representation as complex. Ambassadors also flag internal communication as a complexity leadership doesn't.</p>
+    </div>
+
+    <hr class="rule" style="border-color:rgba(201,168,130,.15);margin:3rem 0">
+    <span class="label">The Tough Talk — Ranked Challenges</span>
+
+    <div class="challenges-list" id="challengeList"></div>
+
+    <div class="challenge-highlight">
+      <p>Total average score: <strong style="color:var(--cream)">2.56 / 5</strong> — Ambassadors feel the role is meaningful but under-defined. The clearest ask: role clarity, actionable tools, and protected time.</p>
+    </div>
+
+    <hr class="rule" style="border-color:rgba(201,168,130,.15);margin:3rem 0">
+    <span class="label">Inclusive Moments Witnessed at Gina Tricot</span>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2rem 0">
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(201,168,130,.15);padding:1.8rem"><div style="font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);margin-bottom:.6rem">Collaboration</div><p style="color:var(--sand);margin:0;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic">Gina Tricot Wellness Day</p></div>
+      <div style="background:rgba(255,255,255,.05);border:1px solid rgba(201,168,130,.15);padding:1.8rem"><div style="font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);margin-bottom:.6rem">Growth</div><p style="color:var(--sand);margin:0;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic">Train-the-Trainer Initiative</p></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LECTURE 2 -->
+<section id="lecture2" style="padding:0">
+  <div class="lecture-header" style="background:var(--walnut)">
+    <div class="wrap">
+      <span class="label" style="color:var(--parchment)">Lecture 2 · Session 2</span>
+      <h2 style="color:var(--cream)">Active Allyship &amp; <em>Psychological Safety</em></h2>
+    </div>
+  </div>
+  <div class="lecture-body">
+    <div class="wrap">
+
+      <div class="allyship-def">"Allyship is a lifelong process of building relationships based on trust, consistency, and accountability with marginalized individuals and traditionally oppressed groups of people."</div>
+
+      <span class="label">Five Principles of Allyship</span>
+      <div class="principles-grid">
+        <div class="principle-item"><span class="code">/01</span><h4>Articulation isn't always perfect</h4><p>It's normal to feel hesitant for fear of saying the wrong thing. Participate anyway — even if you don't have perfect words.</p></div>
+        <div class="principle-item"><span class="code">/02</span><h4>No one knows it all — together we know a lot</h4><p>Each person comes with different levels of lived experience. Practice being humble and look out for what you can learn from each other.</p></div>
+        <div class="principle-item"><span class="code">/03</span><h4>Reflect on the past, aim for action</h4><p>Conversations about allyship will reflect on past experiences — but the focus must be opportunities to move forward and grow.</p></div>
+        <div class="principle-item"><span class="code">/04</span><h4>Acknowledge that intent is not impact</h4><p>Sometimes we cause unintentional harm. Acknowledge that intent and impact are different things — take responsibility for any negative impact.</p></div>
+      </div>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">Psychological Safety</span>
+
+      <div class="allyship-def" style="border-color:var(--walnut)">"Psychological safety means feeling safe to take interpersonal risks, to speak up, to disagree openly, to surface concerns without fear of negative repercussions."</div>
+
+      <div class="ps-stat"><span class="big">89%</span><p>of employees say psychological safety in the workplace is essential — not just important.</p></div>
+
+      <div class="ps-grid">
+        <div class="ps-item"><h4>Inclusivity</h4><p>All employees are given an equal opportunity to flourish, regardless of their situation.</p></div>
+        <div class="ps-item"><h4>Innovation</h4><p>Employees are more likely to take risks — essential to staying innovative. More open-minded and creative.</p></div>
+        <div class="ps-item"><h4>Issue Prevention</h4><p>If people are comfortable admitting mistakes, issues can be spotted early and resolved quickly.</p></div>
+        <div class="ps-item"><h4>Employee Retention</h4><p>Employees who feel psychologically safe in their team are less likely to quit their jobs.</p></div>
+      </div>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">The Allyship Gap — Intent vs Action</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--sand);margin:2.5rem 0">
+        <div class="stat-box"><span class="big" style="font-size:2.2rem">77%</span><p class="desc">See themselves as allies to women of colour</p></div>
+        <div class="stat-box"><span class="big" style="font-size:2.2rem">45%</span><p class="desc">Educate themselves about the experiences of women of colour</p></div>
+        <div class="stat-box"><span class="big" style="font-size:2.2rem">43%</span><p class="desc">Publicly give credit to women of colour for their ideas</p></div>
+        <div class="stat-box"><span class="big" style="font-size:2.2rem">21%</span><p class="desc">Advocate for new opportunities for women of colour</p></div>
+        <div class="stat-box"><span class="big" style="font-size:2.2rem">10%</span><p class="desc">Are actively mentoring women of colour</p></div>
+      </div>
+      <p style="font-size:.72rem;color:var(--tan)">Only 16% of Latinas and 11% of Black women feel they have allies at work — despite 63% of white employees self-identifying as allies.</p>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">7 Behaviours of an Ally</span>
+
+      <div class="behavior-accordion" id="behaviorAccordion">
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Sponsor</span><span class="beh-title">Vocally supports colleagues' work — especially in rooms that build standing and reputation</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>Talk about the expertise you see in others, especially during performance calibrations and promotion discussions</li><li>Recommend people for stretch assignments and learning opportunities</li><li>Share colleagues' career goals with influencers</li></ul></div>
+        </div>
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Champion</span><span class="beh-title">Willingly defers to colleagues from underrepresented groups, giving them access to larger audiences</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>Direct questions about specific topics to employees with subject-matter expertise instead of answering yourself</li><li>Advocate for diverse keynote speakers and panelists</li><li>If asked to keynote and know someone from an underrepresented group who'd be equally good — recommend them</li></ul></div>
+        </div>
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Amplifier</span><span class="beh-title">Ensures that marginalized voices are both heard and respected</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>When someone proposes a good idea, repeat it and give them credit: "I agree with Helen's recommendation..."</li><li>Create a code of conduct for meetings and shared communication channels</li><li>Invite members of underrepresented groups to speak at staff meetings or write for company-wide newsletters</li></ul></div>
+        </div>
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Advocate</span><span class="beh-title">Uses power and influence to bring peers from underrepresented groups into exclusive circles</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>Look closely at invite lists for events, planning meetings, dinners with key partners. If someone marginalized is missing — advocate for them</li><li>Offer to introduce colleagues from underrepresented groups to influential people in your network</li><li>Ask someone from an underrepresented group to co-author a proposal or conference submission</li></ul></div>
+        </div>
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Scholar</span><span class="beh-title">Listens and learns about the challenges faced by colleagues from marginalized groups</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>Read publications, podcasts, or social media by and about underrepresented groups within your industry</li><li>Ask co-workers from marginalized groups about their experience working at your company</li><li>Ask if you can observe discussion groups for underrepresented groups — asking first is essential</li></ul></div>
+        </div>
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Upstander</span><span class="beh-title">Sees wrongdoing and acts to combat it</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>Always speak up if you witness behaviour or speech that is degrading or offensive</li><li>In meetings, shut down off-topic questions asked only to test the presenter</li><li>If you see someone being bullied or harassed, insert yourself: "Hi! What are you folks discussing?" — then check in privately</li></ul></div>
+        </div>
+        <div class="beh-item">
+          <div class="beh-header" onclick="toggleBeh(this)"><span class="beh-icon">The Confidant</span><span class="beh-title">Creates a safe space for members of underrepresented groups to express fears, frustrations, and needs</span><span class="beh-arrow">›</span></div>
+          <div class="beh-body"><ul><li>Believe others' experiences. Don't assume something couldn't happen because you haven't personally experienced it</li><li>Listen and ask questions when someone describes an experience you haven't had. Don't jump in with your own stories</li><li>If you're a manager, hold regular "office hours" encouraging all team members to speak with you about issues</li></ul></div>
+        </div>
+      </div>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">How to Be a True Ally — A.L.L.Y</span>
+      <div class="ally-grid">
+        <div class="ally-item"><span class="ally-letter">A</span><div class="ally-word">Act</div><div class="ally-desc">Confront and interrupt oppression. Show up and speak up.</div></div>
+        <div class="ally-item"><span class="ally-letter">L</span><div class="ally-word">Listen</div><div class="ally-desc">Trust marginalized peoples' lived experiences. Do not invalidate them.</div></div>
+        <div class="ally-item"><span class="ally-letter">L</span><div class="ally-word">Learn</div><div class="ally-desc">Educate yourself about privilege and structures of oppression. Ask questions, be curious.</div></div>
+        <div class="ally-item"><span class="ally-letter">Y</span><div class="ally-word">Yield</div><div class="ally-desc">Be aware of how much space you occupy. Resist the urge to "save" people — marginalized groups should always be at the front of this work.</div></div>
+      </div>
+
+      <hr class="rule" style="margin:3rem 0">
+      <span class="label">7 Practices of Active Allyship</span>
+      <div class="practices-list">
+        <div class="practice-item"><div class="practice-num">1</div><div class="practice-content"><h4>Deep Curiosity</h4><p>Understanding DEI starts with deep curiosity about your own and others' diversity thumbprint — everyone's intersectional identity of multiple dimensions coexisting at the same time. Make a conscious effort to understand biases and their historical, political, and social contexts.</p></div></div>
+        <div class="practice-item"><div class="practice-num">2</div><div class="practice-content"><h4>Honest Introspection</h4><p>Begins with understanding your own biases and how they impact what you say, the decisions you make, and whom you view as successful. Our brain receives 11 million bits of information per second — we consciously process only 40 bits. We rely on heuristics we've built through life experience.</p></div></div>
+        <div class="practice-item"><div class="practice-num">3</div><div class="practice-content"><h4>Humble Acknowledgement</h4><p>We must humbly acknowledge that we don't know or fully comprehend how someone else experiences life. Humble acknowledgement requires admitting "I don't know" and reflecting on our own sources of privilege. Privilege is assuming something isn't a problem because it isn't a problem for you — but privilege is something we can use to lift others.</p></div></div>
+        <div class="practice-item"><div class="practice-num">4</div><div class="practice-content"><h4>Empathetic Engagement</h4><p>About asking the right questions in the right tone — helping someone unpack their biases while preventing their wall of defence coming up. Instead of "you're being biased," ask: "how did you get to that conclusion?" Empathetic engagement is also about listening without getting defensive and apologising without over-apologising.</p></div></div>
+        <div class="practice-item"><div class="practice-num">5</div><div class="practice-content"><h4>Authentic Conversations</h4><p>Enabling allyship requires honest and open conversations, and those require psychological safety. Make a deliberate effort not to gaslight those from underrepresented groups — don't deny a colleague's recollection of events, don't dismiss their experience, don't cast doubt over their feelings.</p></div></div>
+        <div class="practice-item"><div class="practice-num">6</div><div class="practice-content"><h4>Vulnerable Interactions</h4><p>To overcome fear of saying the wrong thing, allies must embrace their own vulnerability. Form a bias compass circle — a trusted, diverse group of colleagues with whom you're comfortable being vulnerable. They provide constructive feedback on where your biases may lie in what you're communicating or a decision you're making.</p></div></div>
+        <div class="practice-item"><div class="practice-num">7</div><div class="practice-content"><h4>Courageous Responsibilities</h4><p>Taking courageous responsibility is about making the most of your own sphere of influence. Be observant of who gets opportunities to be seen and heard — then take steps to include and amplify those who don't. Ask: "whose perspective are we missing?" Recommend underrepresented colleagues for sought-after projects.</p></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGIC DIRECTION -->
+<section id="strategy">
+  <div class="wrap">
+    <span class="label">Strategic Direction — From the Leadership Workshop</span>
+    <h2 class="section-title">Three <em>Focus Areas</em></h2>
+
+    <div class="strat-areas">
+      <div class="strat-area"><h3>Inclusive Culture &amp; Leadership Development</h3><p>An inclusive workplace is not just a value — it is a strategic advantage. By actively developing diverse leadership pathways, employees can bring their whole selves to work. Investing in mentorship, leadership training, and unbiased recruitment ensures equal access to career development — strengthening innovation, engagement, and long-term business success.</p></div>
+      <div class="strat-area"><h3>Authentic Brand Representation &amp; Customer Relations</h3><p>Diversity is not only about internal culture — it is also about how Gina Tricot is seen externally. This means prioritising diversity in marketing, offering inclusive product ranges, and collaborating with a diverse talent base. By aligning brand voice with real representation, stronger relationships are built — reinforcing the position as a fashion brand that truly reflects society.</p></div>
+      <div class="strat-area"><h3>Ethical &amp; Fair Business Practices</h3><p>Gina Tricot is more than just fashion — it is a company that values people. Upholding the highest ethical standards means ensuring fair working conditions, increasing transparency in the supply chain, and prioritising diversity in partnerships. Integrating D&I into sustainability efforts means recognising that our impact extends beyond our own operations.</p></div>
+    </div>
+
+    <hr class="rule" style="margin:3rem 0">
+    <span class="label">Gina Tricot D&I — Vision, Mission &amp; Goals</span>
+
+    <div class="vision-mission">
+      <div class="vm-box"><h4>Vision</h4><p>A fashion industry where everyone feels seen, valued, and empowered. Through inclusion, representation, and openness, we create a workplace and a brand that reflect the diversity of the world around us — because true style knows no boundaries.</p></div>
+      <div class="vm-box"><h4>Mission</h4><p>We integrate diversity and inclusion into everything we do — from company culture to fashion collections. By amplifying different voices, promoting ethical business practices, and designing with care for both people and the planet, we strive for balance.</p></div>
+      <div class="vm-box"><h4>Values</h4><ul style="list-style:none"><li style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--deep);padding:.3rem 0;border-bottom:1px solid var(--cream)">Passion &amp; Commitment</li><li style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--deep);padding:.3rem 0;border-bottom:1px solid var(--cream)">Teamwork</li><li style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--deep);padding:.3rem 0;border-bottom:1px solid var(--cream)">Smartness</li><li style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--deep);padding:.3rem 0">Challenge</li></ul></div>
+    </div>
+
+    <div class="vm-goals">
+      <h4>Underlying Goals</h4>
+      <ul>
+        <li>Create an inclusive and fair workplace — ensure fair, unbiased recruitment, hiring, and promotion processes</li>
+        <li>Develop mentorship and leadership programs that support and elevate diversity</li>
+        <li>Provide continuous D&I education to strengthen awareness and cultural competence</li>
+        <li>Reflect diversity in marketing, campaigns, and collaborations</li>
+        <li>Design inclusive collections that embrace different body types, styles, and cultural influences</li>
+        <li>Support suppliers owned by minority groups and women-led businesses</li>
+        <li>Ensure transparency in sourcing and working conditions to create fair opportunities</li>
+        <li>Promote fair wages, safe working environments, and equal opportunities throughout the entire supply chain</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- INITIATIVES -->
+<section id="initiatives">
+  <div class="wrap">
+    <span class="label">The 12 Initiatives</span>
+    <h2 class="section-title">Where <em>ambassadors</em> move the needle</h2>
+
+    <div class="init-filters">
+      <button class="init-filter active" onclick="filterInit(this,'all')">All 12</button>
+      <button class="init-filter" onclick="filterInit(this,'high')">High Priority</button>
+      <button class="init-filter" onclick="filterInit(this,'fruit')">Low Hanging Fruit</button>
+      <button class="init-filter" onclick="filterInit(this,'complex')">High Complexity</button>
+      <button class="init-filter" onclick="filterInit(this,'interesting')">Interesting but Complex</button>
+    </div>
+
+    <div class="initiatives-grid" id="initGrid"></div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="wrap">
+    <span class="label">2-Year Deployment Plan · Jul 2026 – Jun 2028</span>
+    <h2 class="section-title">Quick wins <em>→</em> High Priority <em>→</em> Complex</h2>
+
+    <div class="roadmap-wrap">
+      <table class="roadmap-table">
+        <thead>
+          <tr>
+            <th class="init-col">Initiative</th>
+            <th>Q3 '26</th><th>Q4 '26</th><th>Q1 '27</th><th>Q2 '27</th>
+            <th>Q3 '27</th><th>Q4 '27</th><th>Q1 '28</th><th>Q2 '28</th>
+          </tr>
+        </thead>
+        <tbody id="roadmapBody"></tbody>
+      </table>
+    </div>
+
+    <div style="display:flex;gap:2rem;margin:1.5rem 0;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="dot-setup"></span><span style="font-size:.7rem;color:var(--tan)">Setup</span></div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="dot-active"></span><span style="font-size:.7rem;color:var(--tan)">Active</span></div>
+      <div style="display:flex;align-items:center;gap:.5rem"><span class="dot-steady"></span><span style="font-size:.7rem;color:var(--tan)">Steady state</span></div>
+    </div>
+
+    <span class="label" style="color:var(--tan);margin-top:3rem">KPI Checkpoints — Reviewed at 6 / 12 / 18 / 24 months</span>
+    <div class="kpi-gates">
+      <div class="kpi-gate"><h4>6 Months · Dec 2026</h4><ul><li>3 quick-win initiatives launched</li><li>100% ambassador awareness of D&I strategy</li><li>Menstrual products in 50% Nordic stores</li><li>2026–27 quarterly themes published</li></ul></div>
+      <div class="kpi-gate"><h4>12 Months · Jun 2027</h4><ul><li>Safe Workplace piloted in 5+ stores</li><li>GinaNow v2 live · usage tracked</li><li>1st gender-balanced screening panel run</li><li>80% employee recognition of D&I strategy</li></ul></div>
+      <div class="kpi-gate"><h4>18 Months · Dec 2027</h4><ul><li>Safe Workplace at 50% Nordic rollout</li><li>Women's Leadership Cohort 1 active</li><li>Inclusive Design checklist embedded</li><li>Equal Opportunities audit complete</li></ul></div>
+      <div class="kpi-gate"><h4>24 Months · Jun 2028</h4><ul><li>Safe Workplace at 100% Nordic rollout</li><li>Top 3 access gaps closed (Equal Opps.)</li><li>Casting variation +30% vs baseline</li><li>Cohort 2 of Women's Leadership begins</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT STEPS -->
+<section id="nextsteps">
+  <div class="wrap">
+    <span class="label">Next Steps &amp; Continued Partnership</span>
+    <h2 class="section-title">Apr → Jul 2026 — <em>From decisions to launch</em></h2>
+
+    <div class="steps90-grid">
+      <div class="step90"><span class="period">Apr → May 2026 · Decisions</span><h3>Lock the Program Shape</h3><ul><li>Martina and Leadership team confirms 12-initiative roadmap</li><li>Sign off the 'D&I at Gina Tricot' one-pager</li><li>Approve Year-1 budget envelope (training, GinaNow v2, menstrual products, facilities)</li><li>Confirm quarterly theme cadence (max 2 active initiatives per ambassador)</li></ul></div>
+      <div class="step90"><span class="period">May → Jun 2026 · Owners &amp; Prep</span><h3>Stand Up the Operating Model</h3><ul><li>Name the owner + supporting ambassador for each of the 12 initiatives</li><li>Define KPI baselines — today's numbers for every metric we'll track</li><li>Book quarterly review cadence on leadership calendars</li><li>Brief regional managers on roadmap and what's coming to stores</li></ul></div>
+      <div class="step90"><span class="period">Jun → Jul 2026 · Q3 Launch Prep</span><h3>Ready to Go on Day 1</h3><ul><li>Strategy one-pager published; menstrual products procurement complete</li><li>Holiday calendar v1 drafted; pilot stores selected for Safe Workplace</li><li>GinaNow v2 design phase opens; Sustainable &amp; Balanced themes set for 2026–27</li><li>Ambassador kickoff scheduled for first week of Q3</li></ul></div>
+    </div>
+
+    <hr class="rule" style="margin:3rem 0">
+    <span class="label">Where Teint Continues as Partner</span>
+
+    <div class="partnership-grid">
+      <div class="partner-track"><div class="track-letter">A</div><h4>Quarterly Program Facilitation &amp; Rhythm</h4><span class="track-meta">4× / year · 2-day sessions · Anchors initiative #6</span><ul><li>Cross-country ambassador quarterly reviews</li><li>Theme planning + initiative reprioritisation</li><li>Workload guardrails — protect ambassador capacity</li></ul></div>
+      <div class="partner-track"><div class="track-letter">B</div><h4>Train-the-Trainer for Ambassadors &amp; Managers</h4><span class="track-meta">Quarterly modules · 1:1 coaching · Anchors initiative #3</span><ul><li>Inclusive leadership curriculum (modular, store-friendly)</li><li>Ambassador role clarity + facilitation skills</li><li>Manager 'Sales Coach'-style inclusion sessions</li></ul></div>
+      <div class="partner-track"><div class="track-letter">C</div><h4>Lead the Complex Initiatives in Year 2</h4><span class="track-meta">Project-based · Q3 2027 onward · Initiatives #10, #11, #12</span><ul><li>Equal Opportunities audit — design and run with HR</li><li>Inclusive Design checklist — co-build with Marketing &amp; Brand</li><li>Representation in Media — advise on policy framework</li></ul></div>
+      <div class="partner-track"><div class="track-letter">D</div><h4>Measurement, KPI Gates &amp; Annual Pulse</h4><span class="track-meta">Quarterly reviews · Annual report · 6 / 12 / 18 / 24-month gates</span><ul><li>Design + run the D&I pulse instrument</li><li>Quarterly KPI dashboards for ED team and ambassadors</li><li>Independent year-end report — what worked, what to change</li></ul></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-brand">Gina Tricot × Teint · Ambassador Program 2026</span>
+  <span class="footer-note">Confidential · Do not distribute</span>
+  <span class="footer-right">Prepared by Teint<br>Rickard Norrefeldt &amp; team</span>
+</footer>
+
+<script>
+/* ── Tab toggle ── */
+function switchTab(btn, id) {
+  document.querySelectorAll('.sf-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.sf-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+
+/* ── Behavior accordion ── */
+function toggleBeh(header) {
+  const item = header.parentElement;
+  const body = item.querySelector('.beh-body');
+  const isOpen = item.classList.contains('open');
+  item.classList.toggle('open', !isOpen);
+  body.classList.toggle('open', !isOpen);
+}
+
+/* ── Priority list ── */
+const priorities = [
+  { name: 'Safe & Attractive Workplace', tag: 'high', w: 100 },
+  { name: 'Understand Our Employees (Language)', tag: 'high', w: 96 },
+  { name: 'Inclusive Leadership & Training', tag: 'high', w: 90 },
+  { name: 'Inclusive Recruitment & Gender Equality', tag: 'high', w: 84 },
+  { name: "Gender Equality & Women's Leadership", tag: 'high', w: 78 },
+  { name: 'Inclusion & Strategy', tag: 'fruit', w: 72 },
+  { name: 'Sustainable & Balanced Inclusion', tag: 'complex', w: 66 },
+  { name: 'Inclusive Design & Communication', tag: 'complex', w: 60 },
+  { name: 'Equal Opportunities (Online & Offline)', tag: 'interesting', w: 54 },
+  { name: 'Representation in Media', tag: 'interesting', w: 48 },
+  { name: 'Free Menstrual Products for All Employees', tag: 'fruit', w: 42 },
+  { name: 'Expanded Holiday Calendar', tag: 'fruit', w: 36 },
+];
+const tagLabels = { high: 'High Priority', complex: 'High Complexity', fruit: 'Low Hanging Fruit', interesting: 'Interesting but Complex' };
+const pl = document.getElementById('priorityList');
+priorities.forEach((p, i) => {
+  pl.innerHTML += `<div class="priority-item">
+    <span class="priority-rank">${i+1}</span>
+    <span class="priority-name">${p.name}</span>
+    <div class="priority-bar-wrap"><div class="priority-bar" style="width:0" data-w="${p.w}"></div></div>
+    <span class="priority-tag tag-${p.tag}">${tagLabels[p.tag]}</span>
+  </div>`;
+});
+setTimeout(() => {
+  document.querySelectorAll('.priority-bar').forEach(b => b.style.width = b.dataset.w + '%');
+}, 400);
+
+/* ── Challenges ── */
+const challenges = [
+  { name: 'None — I feel confident in my role', score: 2.9 },
+  { name: 'Lack of clarity around my role and expectations', score: 2.8 },
+  { name: 'Difficulty translating strategy into concrete actions', score: 2.8 },
+  { name: 'Limited time alongside my day job', score: 2.7 },
+  { name: 'Fear of saying the wrong thing or offending someone', score: 2.6 },
+  { name: 'Resistance or lack of interest from colleagues', score: 2.3 },
+  { name: "Not knowing where my responsibility ends and leadership's begins", score: 2.2 },
+  { name: 'Balancing personal values with business realities', score: 2.2 },
+];
+const cl = document.getElementById('challengeList');
+challenges.forEach(c => {
+  cl.innerHTML += `<div class="challenge-item">
+    <span class="challenge-score">${c.score}</span>
+    <div class="challenge-bar-wrap"><div class="challenge-bar" style="width:${(c.score/5)*100}%"></div></div>
+    <span class="challenge-name">${c.name}</span>
+  </div>`;
+});
+
+/* ── Initiatives data ── */
+const initiatives = [
+  {
+    id:'safe', tag:'high', name:'Safe & Attractive Workplace', rec:false,
+    overview:'As Gina Tricot grows, new roles and more diverse profiles join. People hesitate to speak up about workload or discomfort. A stronger safety net is needed — language accessibility and clearer support for store staff facing aggressive customers.',
+    action:'Roll out a safety & inclusion training program with support tools (First Aid, self-defence guidance, customer escalation protocol).',
+    format:'Meeting / Tool / Training · Monthly',
+    who:'Store Staff, Store Managers, HQ',
+    where:'Stores + Onboarding',
+    owner:'Lotta Kauppinen',
+    ambassador:'Louise Hagel',
+    steps2:'Decide on the platform (Video, Interactive Training, F2F).',
+    steps30:'Structure monthly cadence; plan Nordic deployment by country and store size.',
+    metric:'Pilot in a few stores within 6 months; 50% rollout at 12 months; remaining 50% within 24 months.',
+    barriers:[['Cost and time — training outside working hours adds extra expense.','Tap into the existing training & safety budget.'],['Uneven deployment risk across 150+ stores.','Country-level owners and quarterly audit cadence. — Teint rec']],
+    support:'From Leadership: Time & guidance (Zakaria) · From HR: Tools · From Organization: Engagement',
+    note:'Pair with the New Joiner Journey so safety training is embedded from day one.'
+  },
+  {
+    id:'language', tag:'high', name:'Understand Our Employees (Language)', rec:false,
+    overview:"Communication from HQ rarely reaches store staff directly — most info flows through store managers. The GinaNow app has potential but isn't personalised, so content often feels irrelevant to part-time employees.",
+    action:'Improve the GinaNow communication platform.',
+    format:'Tool · One-off build + ongoing use',
+    who:'Store Staff + HQ',
+    where:'GinaNow App',
+    owner:'Andrine Thome Thamdrup',
+    ambassador:'Julia Persson',
+    steps2:'Design — how to process info and target the right people.',
+    steps30:'Build bridges — define look & feel; establish Store-HQ feedback loop.',
+    metric:'App upgrade delivered + usage rate (target: higher engagement from part-time users vs full-time baseline).',
+    barriers:[['Time, budget, unclear scope of changes needed.','Collect information first — what employees actually want to see in the app.'],["Low adoption from store staff if content still feels generic.","Segment content by role/country; pilot with 3 stores before wider rollout. — Teint rec"]],
+    support:"From Leadership: Mandate + alignment with internal app stakeholders (Sara Janström) · From HR: Guidance + usage surveys targeting part-time employees",
+    note:"Strong overlap with 'Equal Opportunities' — same structural gap between store and HQ."
+  },
+  {
+    id:'leadership-training', tag:'high', name:'Inclusive Leadership & Training', rec:false,
+    overview:"Empowering Leadership has started. Weekly thematic meetings work well in Denmark. But D&I ambassadors and store staff don't feel they have enough training yet, and the ambassador role needs clearer definition.",
+    action:"'Train the trainer' program for D&I ambassadors and store managers.",
+    format:'Training · Quarterly',
+    who:'Store Staff, Store Managers, D&I Ambassadors',
+    where:'Teams / Stores',
+    owner:'Louise Hagel',
+    ambassador:'Victoria Tripla, Fields Mille, Trine Rosenkilde',
+    steps2:'Internal meeting to design the roadmap.',
+    steps30:'Present roadmap to the leadership/management team.',
+    metric:'# sessions run + participation rate; leader confidence uplift in pulse survey. — Teint rec',
+    barriers:[["New topic at GT; lots to do, unclear starting point.","Start with a clear roadmap."],["Ambassadors lack time alongside their day jobs.","Time-boxed 60-min sessions; materials prepared centrally. — Teint rec"]],
+    support:'From Leadership: Support from Martina Svensson + Sara Janström · From HR: Structure / Guidance',
+    note:'Ties directly to the ambassador role-clarity priority from Session 1.'
+  },
+  {
+    id:'recruitment', tag:'high', name:'Inclusive Recruitment & Gender Equality', rec:false,
+    overview:'Less bias in recruitment processes. More men in interview screening. Prioritise women for leadership roles. Track applicant statistics by gender.',
+    action:'More men in interview screening. Highlight that we are open to every gender. Prioritise women for leadership roles. Track applicant statistics by gender.',
+    format:'Tool + process change · Every process',
+    who:'HQ + Stores',
+    where:'Recruitment process',
+    owner:'Sofia Olivebring',
+    ambassador:'Christine Andersen',
+    steps2:'Review Team Tailor — can it be more inclusive? Christine to speak with Martina and HR.',
+    steps30:'Launch the updated Team Tailor flow and run the first batch of gender-balanced screening panels.',
+    metric:'% of applicants who are men; % of women in leadership roles.',
+    barriers:[["If the company doesn't want it.","Have the data ready so we can have an informed discussion."],["We need the right people who fit the role.","Stay fair — evaluate on skill."]],
+    support:'From Leadership: Clarity · From HR: Statistics, adjusted tools, and targets',
+    note:'The Team Tailor intro film may need updating to be more inclusive — encourage diversity in marketing and ads.'
+  },
+  {
+    id:'gender', tag:'high', name:"Gender Equality & Women's Leadership", rec:true,
+    overview:"Women are well represented at store and junior levels but underrepresented in senior leadership and technical/design decision-making. The pipeline exists; the development path doesn't.",
+    action:"Launch a women's leadership development track — mentorship, visible role models, and targeted development for high-potential women.",
+    format:'Training + Tool (mentor pairing) · Annual cohort (12 months)',
+    who:'Mid-career women across HQ and store leadership',
+    where:'HQ + regional manager network',
+    owner:'HR Director',
+    ambassador:'Christine Andersen',
+    steps2:'Baseline gender data for each leadership tier; identify pilot cohort of 8–10.',
+    steps30:'Design 6-month program structure; confirm executive mentors.',
+    metric:'% women in senior leadership; cohort participant progression; retention of participants vs baseline.',
+    barriers:[["Perceived as exclusionary or tokenistic.","Frame as development, not a promotion guarantee; criteria merit-based and transparent."],["Limited number of senior role models available as mentors.","Pair with external mentors from partner organisations where needed."]],
+    support:'From Leadership: Public commitment to targets; executive mentorship time · From HR: Program design, data, progression tracking',
+    note:"Pair tightly with Inclusive Recruitment — that one widens the funnel, this one develops the pipeline already inside Gina Tricot."
+  },
+  {
+    id:'strategy-init', tag:'fruit', name:'Inclusion & Strategy', rec:true,
+    overview:"No single page ambassadors and leaders can point to that says what D&I means at Gina Tricot. The mandate feels abstract and is easy to deprioritise.",
+    action:"Publish a one-page 'D&I at Gina Tricot' strategy — vision, 3 pillars, commitments, owners — co-signed by the Executive Team.",
+    format:'Tool (PDF + intranet page) · One-off launch + annual review',
+    who:'All employees; primary audience: leaders and ambassadors',
+    where:'Intranet + onboarding + store manager meetings',
+    owner:'Head of People / HR Director',
+    ambassador:'Louise Hagel',
+    steps2:'Draft the one-pager; confirm the 3 pillars with leadership.',
+    steps30:'Review with ambassadors; finalise; publish on intranet and share in all manager meetings.',
+    metric:'100% ambassador awareness within 30 days; 80% employee recognition in pulse survey at 3 months.',
+    barriers:[["Strategy feels bureaucratic and gets ignored.","One page only; focused on behaviours, not principles."],["Leadership hesitant to commit publicly to specific targets.","Alignment workshop with ED team before publication."]],
+    support:'From Leadership: Sign-off and visible championship · From HR: Drafting support; integration into onboarding',
+    note:'Keep it short — the goal is activation, not a policy document. This is the anchor every other initiative refers back to.'
+  },
+  {
+    id:'holiday', tag:'fruit', name:'Expanded Holiday Calendar', rec:false,
+    overview:'Be more inclusive in terms of cultural awareness; increase sense of belonging.',
+    action:'Understand what celebrations to include and why. Create a world celebration calendar and prioritise among them.',
+    format:'Yearly calendar',
+    who:'All',
+    where:'Throughout the organisation',
+    owner:'Emma Ottosson',
+    ambassador:'Christine Andersen',
+    steps2:'Research 8–10 globally relevant celebrations; shortlist with ambassador input. — Teint rec',
+    steps30:'Publish v1 calendar on intranet; pilot acknowledgment formats (team moment, poster, intranet post).',
+    metric:'Surveys and feedback from all employees.',
+    barriers:[["Knowledge gap — not everyone knows the context for each celebration.","Info tool box for each celebration."],["Risk of tokenistic or superficial acknowledgment.","Each celebration has context (why, who, how to mark it); participation is opt-in. — Teint rec"]],
+    support:"From Leadership: Show it is important and give the mandate · From HR: Help narrow down celebrations · From Organization: Team leads host one 5-min moment per celebration",
+    note:"Don't go too big. Keep it simple. Ideally HQ supports the stores so they aren't left to figure it out alone."
+  },
+  {
+    id:'menstrual', tag:'fruit', name:'Free Menstrual Products for All', rec:true,
+    overview:"Menstrual products aren't consistently available in staff areas. It creates small but real daily friction, and absence signals that menstruation is not a normal workplace topic.",
+    action:'Install free menstrual products in all employee bathrooms across Nordic stores and HQ.',
+    format:'Tool (procurement + installation) · One-off rollout + monthly restock',
+    who:'All employees — products available to anyone who needs them',
+    where:'Store staff areas + HQ bathrooms',
+    owner:'Facilities / Operations Lead',
+    ambassador:'Core ambassador group',
+    steps2:'Identify vendor; pilot in 3 stores + HQ.',
+    steps30:'Roll out to all Nordic stores; add to monthly facilities checklist.',
+    metric:'% stores with consistent stock (monthly audit); employee satisfaction item in pulse survey.',
+    barriers:[["Procurement cost across 150+ stores.","Treat as a facilities line item; vendor framework agreement for volume pricing."],["Restock reliability varies by store.","Monthly store manager checklist; quarterly audit."]],
+    support:"From Leadership: Budget sign-off; frame as a given, not a benefit · From HR: Coordinate rollout communication",
+    note:"Quickest visible win in this deck — launch before any other Low Hanging Fruit. Signals momentum."
+  },
+  {
+    id:'design-comm', tag:'complex', name:'Inclusive Design & Communication', rec:true,
+    overview:'Brand content (images, copy, tone) currently reflects a narrow demographic. Internal communication also lands differently across stores, languages, and roles. A consistent lens is needed before content ships.',
+    action:'Establish an inclusive design & copy checklist applied before every campaign and major internal announcement.',
+    format:'Tool (checklist + review step in approval flow) · Every campaign + quarterly review',
+    who:'Marketing, internal comms, brand leads',
+    where:'Marketing approval process + GinaNow content',
+    owner:'Marketing Director / Brand Lead',
+    ambassador:'Riina / Gabriella',
+    steps2:'Define v1 checklist (5–7 items); pilot on one upcoming campaign.',
+    steps30:'Add as a mandatory review step; train creative teams.',
+    metric:'% campaigns passing inclusive review on first attempt; employee perception of brand authenticity in pulse survey.',
+    barriers:[["Slows creative process.","Keep the checklist to 5–7 items; assign one named reviewer so it's not a committee."],["Subjective interpretations of 'inclusive enough'.","Include 2–3 concrete examples per checklist item."]],
+    support:'From Leadership: Mandate that inclusive review is not optional · From HR: Partner on training content for creative teams',
+    note:"Coordinate closely with Representation in Media — same team, complementary scope."
+  },
+  {
+    id:'sustainable', tag:'complex', name:'Sustainable & Balanced Inclusion', rec:true,
+    overview:"Inclusion risks becoming event-driven (one workshop, one campaign) rather than embedded day-to-day. Session 1 surfaced ambassador worries about workload and 'initiative fatigue.' We need a rhythm, not a flood.",
+    action:'Build a year-long rhythm — one focused theme per quarter, maximum 2 active initiatives at a time, with explicit quiet periods.',
+    format:'Ritual (quarterly planning) · Quarterly',
+    who:'All ambassadors + leadership sponsor',
+    where:'Ambassador network (cross-country)',
+    owner:'D&I Program Lead',
+    ambassador:'Core ambassador group',
+    steps2:'Map all currently active initiatives; identify overlap and overload.',
+    steps30:'Set the 2026 quarterly themes and communicate to ambassadors.',
+    metric:'Ambassador satisfaction ≥ 4/5 in semi-annual pulse; fewer than 2 initiatives active per person per quarter.',
+    barriers:[["Pressure to say yes to every new request.","A visible 'parking lot' for ideas with transparent criteria for prioritisation."],["Paused initiatives lose momentum.","Every paused initiative has a named owner and a restart trigger."]],
+    support:'From Leadership: Protect ambassador time; resist over-committing · From HR: Track workload; quarterly check-in with ambassadors',
+    note:'This is the meta-initiative — it sets the pace for every other one in this deck.'
+  },
+  {
+    id:'media', tag:'interesting', name:'Representation in Media', rec:false,
+    overview:"How Gina Tricot visually brands itself. We need more diversity among models in campaigns — today it feels similar vs brand identity. Show different sizes and bodies.",
+    action:'More diversity among models in ads. Better marketing choices — words, tonality. More variation.',
+    format:'Images and text · For each campaign',
+    who:'External target group — and the company itself, to feel GT is inclusive',
+    where:'Marketing teams, HR, and stores',
+    owner:'Riina',
+    ambassador:'Gabriella',
+    steps2:'Initiate discussion with marketing and HR. Review models used in recent campaigns.',
+    steps30:'Define variation vs brand identity.',
+    metric:'How many new faces and bodies we see in campaigns — evidence of variation.',
+    barriers:[["The model world looks the way it looks.","Partner with casting agencies specialising in inclusive representation; set quarterly diversity targets for casting."],["Unclear mandate and company opinion on branding and tonality.","Alignment session with ED team on brand direction; formalise inclusive casting policy. — Teint rec"]],
+    support:'From Leadership: Mandate and the direction they want · From Brand team: Find diverse bodies and faces',
+    note:'Include age variation in the group constellations too.'
+  },
+  {
+    id:'equalopps', tag:'interesting', name:'Equal Opportunities (Online & Offline)', rec:true,
+    overview:"Career development, visibility, and opportunity allocation often work differently for store-based vs HQ-based employees. Remote/hybrid and in-store roles have unequal access to training, leadership exposure, and advancement.",
+    action:'Map every development touchpoint (trainings, leadership visits, internal moves, posted roles) and identify where access is asymmetric between store and HQ.',
+    format:'Tool (audit + heat map) · One-off audit + annual refresh',
+    who:'All employees — focus on Store vs HQ gap',
+    where:'HR systems, training platform, internal mobility process',
+    owner:'HR / Talent Lead',
+    ambassador:'Andrine Thome Thamdrup',
+    steps2:"List all development touchpoints; collect participation data by role and location.",
+    steps30:'Produce Store-vs-HQ heat map; share with leadership.',
+    metric:"Closure of the top 3 identified gaps within 6 months; store-employee mobility rate into HQ roles.",
+    barriers:[["Store schedules don't accommodate HQ-designed training.","Redesign 1–2 key trainings for asynchronous / short-format delivery."],["Internal moves to HQ perceived as unrealistic by store staff.","Publish examples of store-to-HQ moves; create a visible pathway."]],
+    support:'From Leadership: Commit to closing identified gaps · From HR: Audit execution, data, redesign support',
+    note:"Strongly connected to Understand Our Employees (Language) — same underlying structural gap between store and HQ."
+  }
+];
+
+function buildInitCard(d) {
+  return `<div class="init-card" data-tag="${d.tag}">
+    <div class="init-card-header">
+      <div>
+        <span class="priority-badge badge-${d.tag}">${tagLabels[d.tag]}</span>
+        ${d.rec ? '<span class="teint-rec">Teint rec</span>' : ''}
+      </div>
+      <h3>${d.name}</h3>
+    </div>
+    <div class="init-card-body">
+      <div class="init-grid9">
+        <div class="init-cell" style="grid-column:1/-1"><span class="cell-label">Problem we are solving</span><p>${d.overview}</p></div>
+        <div class="init-cell" style="grid-column:1/-1"><span class="cell-label">Concrete action</span><p>${d.action}</p></div>
+        <div class="init-cell"><span class="cell-label">Format &amp; Frequency</span><p>${d.format}</p></div>
+        <div class="init-cell"><span class="cell-label">Who &amp; Where</span><p><strong>${d.who}</strong><br>${d.where}</p></div>
+        <div class="init-cell"><span class="cell-label">Ownership</span><p><strong>Owner:</strong> ${d.owner}<br><strong>Ambassador:</strong> ${d.ambassador}</p></div>
+        <div class="init-cell"><span class="cell-label">First 2 Weeks</span><p>${d.steps2}</p></div>
+        <div class="init-cell"><span class="cell-label">First 30 Days</span><p>${d.steps30}</p></div>
+        <div class="init-cell"><span class="cell-label">Success Metric</span><p>${d.metric}</p></div>
+        <div class="init-cell">
+          <span class="cell-label">Barriers &amp; Solutions</span>
+          ${d.barriers.map(b=>`<p class="barrier">↳ ${b[0]}</p><p class="solution">${b[1]}</p>`).join('')}
+        </div>
+        <div class="init-cell" style="grid-column:1/-1"><span class="cell-label">Support Needed</span><p>${d.support}</p></div>
+      </div>
+      ${d.note ? `<div class="init-teint-note">Teint note: ${d.note}</div>` : ''}
+    </div>
+  </div>`;
+}
+document.getElementById('initGrid').innerHTML = initiatives.map(buildInitCard).join('');
+
+function filterInit(btn, tag) {
+  document.querySelectorAll('.init-filter').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.init-card').forEach(c => {
+    c.classList.toggle('hidden', tag !== 'all' && c.dataset.tag !== tag);
+  });
+}
+
+/* ── Roadmap ── */
+const roadmapInitiatives = [
+  { name:'1. Inclusion & Strategy', dots:['s','a','.','.','ss','ss','ss','ss'] },
+  { name:'2. Free Menstrual Products', dots:['s','a','ss','ss','ss','ss','ss','ss'] },
+  { name:'3. Sustainable & Balanced', dots:['s','a','a','a','ss','ss','ss','ss'] },
+  { name:'4. Expanded Holiday Calendar', dots:['.','s','a','ss','ss','ss','ss','ss'] },
+  { name:'5. Safe & Attractive Workplace', dots:['.','s','a','a','a','ss','ss','ss'] },
+  { name:'6. Understand Employees (Language)', dots:['.','s','a','a','a','ss','ss','ss'] },
+  { name:'7. Inclusive Recruitment & Gender Eq.', dots:['.','.','.','s','a','a','ss','ss'] },
+  { name:'8. Inclusive Leadership & Training', dots:['.','s','a','a','ss','ss','ss','ss'] },
+  { name:"9. Gender Eq. & Women's Leadership", dots:['.','.','.','.','s','a','a','ss'] },
+  { name:'10. Inclusive Design & Communication', dots:['.','.','.','.','s','a','a','ss'] },
+  { name:'11. Representation in Media', dots:['.','.','.','.','.','s','a','a'] },
+  { name:'12. Equal Opportunities (On/Offline)', dots:['.','.','.','.','.','s','a','ss'] },
+];
+const rb = document.getElementById('roadmapBody');
+roadmapInitiatives.forEach(r => {
+  const cells = r.dots.map(d => {
+    if(d==='.') return '<td class="q-cell"></td>';
+    if(d==='s') return '<td class="q-cell"><span class="dot-setup"></span></td>';
+    if(d==='a') return '<td class="q-cell"><span class="dot-active"></span></td>';
+    if(d==='ss') return '<td class="q-cell"><span class="dot-steady"></span></td>';
+    return '<td></td>';
+  }).join('');
+  rb.innerHTML += `<tr><td class="init-name">${r.name}</td>${cells}</tr>`;
+});
+
+/* ── Scroll reveal ── */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.init-card, .strat-area, .ps-item, .partner-track, .step90').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(16px)';
+  el.style.transition = 'opacity .5s ease, transform .5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
